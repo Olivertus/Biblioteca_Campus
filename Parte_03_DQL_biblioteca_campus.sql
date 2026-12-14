@@ -1,7 +1,7 @@
 -- =====================================================================
 -- Taller Ejercicio 2 - Biblioteca Campus
 -- PARTE 3: DQL (Data Query Language)
--- Requiere haber ejecutado 01_DDL y 02_DML
+-- Requiere haber ejecutado Parte_01_DDL y Parte_02_DML
 -- =====================================================================
 
 USE biblioteca_campus;
