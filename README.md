@@ -1,4 +1,4 @@
-#Biblioteca Campus (MySQL)
+# Biblioteca Campus (MySQL)
 
 Solución al Ejercicio 2 del módulo MySQL 1 de Campuslands. El proyecto modela una biblioteca de campus con autores, libros, socios y préstamos, y se implementa en MySQL 8 con MySQL Workbench.
 
