@@ -1,7 +1,7 @@
 -- =====================================================================
 -- Taller Ejercicio 2 - Biblioteca Campus
 -- PARTE 2: DML (Data Manipulation Language)
--- Requiere haber ejecutado antes 01_DDL_biblioteca_campus.sql
+-- Requiere haber ejecutado antes Parte_01_DDL_biblioteca_campus.sql
 -- =====================================================================
 
 USE biblioteca_campus;
