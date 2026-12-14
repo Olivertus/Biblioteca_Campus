@@ -2,8 +2,8 @@
 -- Taller Ejercicio 2 - Biblioteca Campus
 -- PARTE 1: DDL (Data Definition Language)
 -- Motor: MySQL 8.x (MySQL Workbench)
--- Ejecutar primero este archivo, luego 02_DML_biblioteca_campus.sql
--- y por último 03_DQL_biblioteca_campus.sql
+-- Ejecutar primero este archivo, luego Parte_02_DML_biblioteca_campus.sql
+-- y por último Parte_03_DQL_biblioteca_campus.sql
 -- =====================================================================
 
 
