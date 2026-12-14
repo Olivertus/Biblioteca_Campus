@@ -1,4 +1,4 @@
-# Ejercicio 2: Biblioteca Campus (MySQL)
+#Biblioteca Campus (MySQL)
 
 Solución al Ejercicio 2 del módulo MySQL 1 de Campuslands. El proyecto modela una biblioteca de campus con autores, libros, socios y préstamos, y se implementa en MySQL 8 con MySQL Workbench.
 
@@ -6,10 +6,10 @@ Solución al Ejercicio 2 del módulo MySQL 1 de Campuslands. El proyecto modela 
 
 | Archivo | Descripción |
 |---|---|
-| `01_DDL_biblioteca_campus.sql` | Parte 1 (DDL): crea la base de datos, las tablas, las llaves primarias y foráneas, y las modificaciones con `ALTER TABLE`. |
-| `02_DML_biblioteca_campus.sql` | Parte 2 (DML): inserta los datos, actualiza préstamos, socios y libros, y elimina al socio 6 respetando la integridad referencial. |
-| `03_DQL_biblioteca_campus.sql` | Parte 3 (DQL): cuatro consultas `SELECT` con `WHERE`, `ORDER BY`, `AND`, `OR`, `NOT` e `IS NULL`. |
-| `Informe_evidencias_biblioteca_campus_con_pies.docx` | Informe con capturas de pantalla que verifican la estructura, los datos y los resultados de cada parte. |
+| `Parte_01_DDL_biblioteca_campus.sql` | Parte 1 (DDL): crea la base de datos, las tablas, las llaves primarias y foráneas, y las modificaciones con `ALTER TABLE`. |
+| `Parte_02_DML_biblioteca_campus.sql` | Parte 2 (DML): inserta los datos, actualiza préstamos, socios y libros, y elimina al socio 6 respetando la integridad referencial. |
+| `Parte_03_DQL_biblioteca_campus.sql` | Parte 3 (DQL): cuatro consultas `SELECT` con `WHERE`, `ORDER BY`, `AND`, `OR`, `NOT` e `IS NULL`. |
+| `Informe_evidencias_Biblioteca_Campus.docx` | Informe con capturas de pantalla que verifican la estructura, los datos y los resultados de cada parte. |
 
 ## Requisitos
 
