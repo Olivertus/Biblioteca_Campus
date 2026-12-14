@@ -8,7 +8,7 @@ USE biblioteca_campus;
 
 -- MySQL Workbench trae activado "Safe Updates", que bloquea UPDATE y
 -- DELETE que no usan una clave en el WHERE. Se desactiva solo para
--- esta sesión, para poder ejecutar la actualización por género (2.4).
+-- esta sesión, para poder ejecutar la actualización.
 SET SQL_SAFE_UPDATES = 0;
 
 
