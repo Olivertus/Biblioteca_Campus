@@ -20,15 +20,14 @@ Solución al Ejercicio 2 del módulo MySQL 1 de Campuslands. El proyecto modela 
 
 Ejecuta los archivos en este orden, porque cada uno depende del anterior:
 
-1. `01_DDL_biblioteca_campus.sql`
-2. `02_DML_biblioteca_campus.sql`
-3. `03_DQL_biblioteca_campus.sql`
+1. `Parte_01_DDL_biblioteca_campus.sql`
+2. `Parte_02_DML_biblioteca_campus.sql`
+3. `Parte_03_DQL_biblioteca_campus.sql`
 
 El primer archivo usa `DROP DATABASE IF EXISTS`, así que borra la base `biblioteca_campus` si ya existe y la vuelve a crear. Esto permite reejecutar el proceso completo desde cero.
 
 ## Notas
 
-- MySQL Workbench activa por defecto el modo **Safe Updates**, que bloquea `UPDATE` y `DELETE` sin llave primaria en el `WHERE`. El archivo 02 lo desactiva con `SET SQL_SAFE_UPDATES = 0;` para la actualización por género y lo vuelve a activar al final. Si Workbench sigue bloqueando la ejecución, desactívalo desde *Edit → Preferences → SQL Editor*.
 - Los datos insertados en el archivo 02 son de ejemplo y están diseñados para que las consultas de la Parte 3 devuelvan los resultados esperados.
 - La eliminación del socio 6 se hace en dos pasos: primero sus préstamos y después el socio. Borrar al socio primero provocaría un error de llave foránea (1451), porque la tabla `prestamo` depende de `socio`.
 
